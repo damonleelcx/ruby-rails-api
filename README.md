@@ -28,9 +28,9 @@ curl -X POST http://localhost:3000/api/signup \
   -H "Content-Type: application/json" \
   -d '{
     "user": {
-      "name": "damon",
-      "email": "damon2@gmail.com",
-      "password": "Password123!",
-      "password_confirmation": "Password123!"
+      "name": "xxx",
+      "email": "xxx@gmail.com",
+      "password": "xxx",
+      "password_confirmation": "xxx"
     }
   }'
